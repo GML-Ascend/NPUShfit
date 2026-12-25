@@ -1,0 +1,4 @@
+#!/bin/bash
+base="$(cd "$(dirname "$0")" && pwd)"
+if [ -f "$base/runtime.env" ]; then source "$base/runtime.env"; fi
+exec python -B "$base/src/console.py" "$@"
